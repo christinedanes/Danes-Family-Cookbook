@@ -7,6 +7,7 @@ All our favorite recipes in one place
 - [Thick and Chewy M&M Cookie Bars](desserts/thick-and-chewy-mm-cookie-bars.md)
 
 ## Dinners
+- [30 Minute Honey Garlic Chicken](dinners/honey-garlic-chicken.md)
 - [Naked Chicken Tenders](dinners/naked-chicken-tenders.md)
 - [Skillet Chicken With Mushrooms and Caramelized Onions](dinners/skillet-chicken-mushrooms-caramelized-onions.md)
 - [Slow Cooker Birria Tacos](dinners/slow-cooker-birria-tacos.md)
