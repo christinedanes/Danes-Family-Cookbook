@@ -1,4 +1,4 @@
-# 30 Minute Honey Garlic Chicken
+# Honey Garlic Chicken Wings
 
 **Source:** https://www.halfbakedharvest.com/honey-garlic-chicken/
 **Originally from:** Tieghan Gerard (Half Baked Harvest)
