@@ -7,6 +7,7 @@ All our favorite recipes in one place
 - [Thick and Chewy M&M Cookie Bars](desserts/thick-and-chewy-mm-cookie-bars.md)
 
 ## Dinners
+- [Avocado Mojo Bowls with Sweet Potato and Chicken](dinners/avocado-mojo-bowls-with-sweet-potato-and-chicken.md)
 - [Burger Bowls with House Sauce and Ranch Fries](dinners/burger-bowls-with-house-sauce-and-ranch-fries.md)
 - [Honey Garlic Chicken Wings](dinners/honey-garlic-chicken-wings.md)
 - [Naked Chicken Tenders](dinners/naked-chicken-tenders.md)
