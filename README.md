@@ -7,6 +7,7 @@ All our favorite recipes in one place
 - [Thick and Chewy M&M Cookie Bars](desserts/thick-and-chewy-mm-cookie-bars.md)
 
 ## Dinners
+- [Burger Bowls with House Sauce and Ranch Fries](dinners/burger-bowls-with-house-sauce-and-ranch-fries.md)
 - [Honey Garlic Chicken Wings](dinners/honey-garlic-chicken-wings.md)
 - [Naked Chicken Tenders](dinners/naked-chicken-tenders.md)
 - [Skillet Chicken With Mushrooms and Caramelized Onions](dinners/skillet-chicken-mushrooms-caramelized-onions.md)
