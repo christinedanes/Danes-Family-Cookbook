@@ -13,6 +13,7 @@ All our favorite recipes in one place
 - [Naked Chicken Tenders](dinners/naked-chicken-tenders.md)
 - [Skillet Chicken With Mushrooms and Caramelized Onions](dinners/skillet-chicken-mushrooms-caramelized-onions.md)
 - [Slow Cooker Birria Tacos](dinners/slow-cooker-birria-tacos.md)
+- [Sour Cream and Green Chile Chicken Enchiladas](dinners/sour-cream-and-green-chile-chicken-enchiladas.md)
 - [Sweet Potato Burger Bowls](dinners/sweet-potato-burger-bowls.md)
 - [Thai Basil Beef and Lemongrass Rice Bowls](dinners/thai-basil-beef-lemongrass-rice-bowls.md)
 
