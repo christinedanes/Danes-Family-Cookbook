@@ -22,4 +22,5 @@ All our favorite recipes in one place
 
 ## Soups
 - [Carrot-Ginger Soup](soups/carrot-ginger-soup.md)
+- [Spicy Lasagna Soup](soups/spicy-lasagna-soup.md)
 <!-- RECIPES-END -->
