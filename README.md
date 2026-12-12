@@ -4,6 +4,7 @@ All our favorite recipes in one place
 <!-- RECIPES-START -->
 ## Desserts
 - [Rocky Mountain Chocolate Chip Cookies](desserts/rocky-mountain-chocolate-chip-cookies.md)
+- [Salted Brown Butter Crispy Treats](desserts/salted-brown-butter-crispy-treats.md)
 - [Thick and Chewy M&M Cookie Bars](desserts/thick-and-chewy-mm-cookie-bars.md)
 
 ## Dinners
