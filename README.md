@@ -12,6 +12,7 @@ All our favorite recipes in one place
 - [Burger Bowls with House Sauce and Ranch Fries](dinners/burger-bowls-with-house-sauce-and-ranch-fries.md)
 - [Honey Garlic Chicken Wings](dinners/honey-garlic-chicken-wings.md)
 - [Naked Chicken Tenders](dinners/naked-chicken-tenders.md)
+- [One-Pan Honey Garlic Kielbasa and Veggies with Roasted Potatoes](dinners/one-pan-honey-garlic-kielbasa-and-veggies.md)
 - [Skillet Chicken With Mushrooms and Caramelized Onions](dinners/skillet-chicken-mushrooms-caramelized-onions.md)
 - [Slow Cooker Birria Tacos](dinners/slow-cooker-birria-tacos.md)
 - [Sour Cream and Green Chile Chicken Enchiladas](dinners/sour-cream-and-green-chile-chicken-enchiladas.md)
