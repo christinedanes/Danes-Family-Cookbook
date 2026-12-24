@@ -3,6 +3,7 @@ All our favorite recipes in one place
 
 <!-- RECIPES-START -->
 ## Desserts
+- [Drop Christmas Sugar Cookies](desserts/drop-christmas-sugar-cookies.md)
 - [Mom's Peanut Butter Cup Cookies](desserts/moms-peanut-butter-cup-cookies.md)
 - [Rocky Mountain Chocolate Chip Cookies](desserts/rocky-mountain-chocolate-chip-cookies.md)
 - [Salted Brown Butter Crispy Treats](desserts/salted-brown-butter-crispy-treats.md)
