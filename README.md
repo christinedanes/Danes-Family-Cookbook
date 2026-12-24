@@ -10,6 +10,7 @@ All our favorite recipes in one place
 - [Thick and Chewy M&M Cookie Bars](desserts/thick-and-chewy-mm-cookie-bars.md)
 
 ## Dinners
+- [4 Cheese Sage Pesto Florentine Lasagna](dinners/sage-pesto-florentine-lasagna.md)
 - [Avocado Mojo Bowls with Sweet Potato and Chicken](dinners/avocado-mojo-bowls-with-sweet-potato-and-chicken.md)
 - [Burger Bowls with House Sauce and Ranch Fries](dinners/burger-bowls-with-house-sauce-and-ranch-fries.md)
 - [Honey Garlic Chicken Wings](dinners/honey-garlic-chicken-wings.md)
